@@ -1,0 +1,6 @@
+export const featuredGames = [
+  { id: 'local-1', title: 'Neon Horizon', category: 'Action', price: 59.99, image: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=85', description: 'Race across a vivid cyberpunk city in this high-speed action adventure.', rating: { rate: 4.8, count: 248 } },
+  { id: 'local-2', title: 'Kingdoms of Ember', category: 'RPG', price: 49.99, image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=85', description: 'Build your legend in a sprawling fantasy world filled with ancient secrets.', rating: { rate: 4.7, count: 193 } },
+  { id: 'local-3', title: 'Velocity League', category: 'Racing', price: 39.99, image: 'https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=85', description: 'Tune your ride and take on the world in an all-out street racing series.', rating: { rate: 4.6, count: 121 } },
+  { id: 'local-4', title: 'Deep Space Protocol', category: 'Adventure', price: 44.99, image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85', description: 'Explore a mysterious frontier at the edge of a distant star system.', rating: { rate: 4.9, count: 306 } }
+];
